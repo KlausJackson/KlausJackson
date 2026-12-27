@@ -57,6 +57,6 @@ I still know how to code, but I don't do it as much as I used to. Now I focus mo
     
   [![Patreon](https://img.shields.io/badge/Patreon-AC2AC2?style=for-the-badge&logo=patreon&logoColor=white)](https://patreon.com/KlausJackson)
   [![Buy Me A Coffee](https://img.shields.io/badge/BuyMeCoffee-FFFF00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/KlausJackson)
-  ![A very nice image](image.jpeg)
+<!--   ![A very nice image](image.jpeg) -->
 
 </details>
